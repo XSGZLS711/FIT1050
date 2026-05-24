@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-label="Cultural exchange evening">
+  <rect width="960" height="600" fill="#7f101b"/>
+  <circle cx="760" cy="125" r="84" fill="#e7b64b" opacity="0.9"/>
+  <g fill="#bd2d35">
+    <path d="M165 90 H265 L245 180 H185 Z"/>
+    <path d="M395 72 H495 L475 162 H415 Z"/>
+    <path d="M615 100 H715 L695 190 H635 Z"/>
+  </g>
+  <g stroke="#ffe6a4" stroke-width="5" stroke-linecap="round">
+    <path d="M215 90 V48"/>
+    <path d="M445 72 V38"/>
+    <path d="M665 100 V54"/>
+  </g>
+  <ellipse cx="480" cy="470" rx="365" ry="58" fill="#0b2732" opacity="0.8"/>
+  <rect x="210" y="344" width="540" height="86" rx="43" fill="#fbf8f1"/>
+  <g transform="translate(300 340)">
+    <circle cx="0" cy="-80" r="34" fill="#efbd91"/>
+    <path d="M-62 -24 C-46 -68 46 -68 62 -24 L82 110 L-82 110 Z" fill="#e7b64b"/>
+  </g>
+  <g transform="translate(480 336)">
+    <circle cx="0" cy="-84" r="36" fill="#d9a276"/>
+    <path d="M-66 -26 C-48 -72 48 -72 66 -26 L88 118 L-88 118 Z" fill="#a71624"/>
+  </g>
+  <g transform="translate(660 340)">
+    <circle cx="0" cy="-80" r="34" fill="#f0c09e"/>
+    <path d="M-62 -24 C-46 -68 46 -68 62 -24 L82 110 L-82 110 Z" fill="#bd2d35"/>
+  </g>
+  <g fill="#ffe6a4" opacity="0.72">
+    <circle cx="130" cy="230" r="5"/>
+    <circle cx="220" cy="245" r="4"/>
+    <circle cx="338" cy="185" r="6"/>
+    <circle cx="545" cy="220" r="5"/>
+    <circle cx="825" cy="260" r="4"/>
+    <circle cx="875" cy="335" r="6"/>
+  </g>
+</svg>

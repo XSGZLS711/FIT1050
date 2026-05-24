@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-label="Career workshop">
+  <rect width="960" height="600" fill="#f7f4ec"/>
+  <rect x="96" y="74" width="768" height="370" rx="28" fill="#fffdf8" stroke="#ded6c8" stroke-width="4"/>
+  <rect x="150" y="126" width="410" height="34" rx="17" fill="#a71624"/>
+  <rect x="150" y="190" width="620" height="20" rx="10" fill="#d9e6e0"/>
+  <rect x="150" y="232" width="540" height="20" rx="10" fill="#d9e6e0"/>
+  <rect x="150" y="274" width="462" height="20" rx="10" fill="#d9e6e0"/>
+  <path d="M650 335 L705 252 L760 305 L815 214" fill="none" stroke="#bd2d35" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="650" cy="335" r="16" fill="#e7b64b"/>
+  <circle cx="705" cy="252" r="16" fill="#e7b64b"/>
+  <circle cx="760" cy="305" r="16" fill="#e7b64b"/>
+  <circle cx="815" cy="214" r="16" fill="#e7b64b"/>
+  <rect x="190" y="445" width="580" height="36" rx="18" fill="#24201f" opacity="0.18"/>
+  <g transform="translate(255 432)">
+    <circle cx="0" cy="-70" r="32" fill="#efbd91"/>
+    <path d="M-55 -18 C-40 -58 40 -58 55 -18 L74 90 L-74 90 Z" fill="#a71624"/>
+  </g>
+  <g transform="translate(470 432)">
+    <circle cx="0" cy="-70" r="32" fill="#d9a276"/>
+    <path d="M-55 -18 C-40 -58 40 -58 55 -18 L74 90 L-74 90 Z" fill="#bd2d35"/>
+  </g>
+  <g transform="translate(680 432)">
+    <circle cx="0" cy="-70" r="32" fill="#f0c09e"/>
+    <path d="M-55 -18 C-40 -58 40 -58 55 -18 L74 90 L-74 90 Z" fill="#e7b64b"/>
+  </g>
+</svg>

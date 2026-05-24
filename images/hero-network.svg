@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" role="img" aria-label="Chinese pavilion, bridge and city skyline representing China-Australia connection">
+  <defs>
+    <linearGradient id="redSky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#7f101b"/>
+      <stop offset="1" stop-color="#bf4f35"/>
+    </linearGradient>
+    <linearGradient id="mapGrad" x1="0" x2="1">
+      <stop offset="0" stop-color="#e0ad21"/>
+      <stop offset="1" stop-color="#fff3b8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="760" fill="url(#redSky)"/>
+
+  <g opacity="0.16" fill="none" stroke="#fff8dd" stroke-width="3">
+    <path d="M-40 600 C205 420 360 450 535 350 S840 205 1110 325 S1450 510 1640 345"/>
+    <path d="M15 690 C250 455 410 500 615 385 S910 250 1160 380 S1435 535 1600 430"/>
+    <path d="M1020 80 C1165 150 1260 178 1412 115"/>
+  </g>
+
+  <g transform="translate(1040 143)">
+    <circle cx="210" cy="105" r="210" fill="#f1ce6d" opacity="0.28"/>
+    <g opacity="0.72">
+      <rect x="40" y="280" width="72" height="210" rx="7" fill="#5b141c"/>
+      <rect x="136" y="230" width="96" height="260" rx="7" fill="#641721"/>
+      <rect x="258" y="302" width="65" height="188" rx="7" fill="#5b141c"/>
+      <rect x="360" y="248" width="95" height="242" rx="7" fill="#641721"/>
+      <g fill="#e7c561" opacity="0.82">
+        <rect x="62" y="309" width="18" height="20"/>
+        <rect x="91" y="309" width="18" height="20"/>
+        <rect x="162" y="265" width="21" height="23"/>
+        <rect x="195" y="265" width="21" height="23"/>
+        <rect x="385" y="282" width="21" height="23"/>
+        <rect x="418" y="282" width="21" height="23"/>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(990 342)">
+    <ellipse cx="235" cy="278" rx="410" ry="54" fill="#570d16" opacity="0.36"/>
+    <path d="M-120 232 C70 75 415 75 610 232" fill="none" stroke="#ffe8a3" stroke-width="24" stroke-linecap="round"/>
+    <path d="M-120 232 C70 75 415 75 610 232" fill="none" stroke="#fff9d9" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+    <g fill="#f4d46b">
+      <circle cx="18" cy="148" r="11"/>
+      <circle cx="150" cy="96" r="11"/>
+      <circle cx="307" cy="96" r="11"/>
+      <circle cx="455" cy="151" r="11"/>
+    </g>
+  </g>
+
+  <g transform="translate(1060 255)">
+    <path d="M100 20 C165 66 275 66 342 20 C284 98 159 99 100 20Z" fill="#f7d96d"/>
+    <path d="M76 58 H366 L330 95 H113 Z" fill="#7f101b"/>
+    <path d="M118 95 H320 L304 128 H135 Z" fill="#c52d35"/>
+    <rect x="151" y="128" width="132" height="178" fill="#fff7df"/>
+    <rect x="174" y="160" width="32" height="146" fill="#a71624"/>
+    <rect x="232" y="160" width="32" height="146" fill="#a71624"/>
+    <path d="M121 306 H313 L344 342 H88 Z" fill="#7f101b"/>
+    <path d="M60 342 H374 L340 383 H96 Z" fill="#c52d35"/>
+    <path d="M28 383 H407 L360 432 H73 Z" fill="#7f101b"/>
+    <g fill="#e0ad21">
+      <rect x="122" y="110" width="194" height="10" rx="5"/>
+      <rect x="103" y="324" width="239" height="10" rx="5"/>
+      <rect x="75" y="363" width="293" height="10" rx="5"/>
+    </g>
+  </g>
+
+  <g transform="translate(885 505)">
+    <path d="M0 120 C80 52 166 52 246 120" fill="none" stroke="url(#mapGrad)" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="0" cy="120" r="12" fill="#fff7df"/>
+    <circle cx="246" cy="120" r="12" fill="#fff7df"/>
+    <path d="M-58 147 H306" stroke="#2a2020" stroke-width="19" stroke-linecap="round" opacity="0.68"/>
+  </g>
+
+  <g transform="translate(114 116)" opacity="0.16" fill="#fffdf8">
+    <path d="M34 17 C82 0 130 7 175 38 C142 26 92 26 34 17Z"/>
+    <path d="M110 64 C150 50 192 54 228 76 C191 70 154 70 110 64Z"/>
+  </g>
+
+</svg>
